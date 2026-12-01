@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Reject Non-IP
-# Last Updated: 2026-10-23T10:57:17.139Z
-# Size: 356
+# Last Updated: 2026-12-01T01:42:50.542Z
+# Size: 355
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -34,9 +34,9 @@
 #   - https://ublockorigin.pages.dev/thirdparties/easylist-newsletters.txt
 #   - https://ublockorigin.pages.dev/thirdparties/easylist-notifications.txt
 #
-# $content-hash-v1$:r0RBCuSLAK0R78B0K931mZtxMSYyL61K8GIYEX-tnoY$
+# $content-hash-v1$:v5dZ7JquJ0oOe6ypao-vDdvCUdJYmjWgfsqi_MTL_Nc$
 #########################################
-DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
+DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,data
 DOMAIN-SUFFIX,api.bz
 DOMAIN-SUFFIX,bgp.co
@@ -93,7 +93,6 @@ DOMAIN-SUFFIX,holashop.org
 DOMAIN-SUFFIX,lum-bext.com
 DOMAIN-SUFFIX,proxyway.com
 DOMAIN-SUFFIX,taxility.com
-DOMAIN-SUFFIX,amplitude.com
 DOMAIN-SUFFIX,brightvpn.com
 DOMAIN,dns.iqiyi.com
 DOMAIN,doh.iqiyi.com
