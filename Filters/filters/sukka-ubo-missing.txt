@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in uBO (but exist in AdGuard)
-! Last modified: Tue, 08 Dec 2026 01:46:11 GMT
+! Last modified: Tue, 08 Dec 2026 23:26:48 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,7 +8,7 @@
 ! Included filters:
 ! * AdGuard Tracking Protection filter (Optimized)
 !   - URL: https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt
-!   - Version: 2.1.17.24
+!   - Version: 2.1.17.33
 ! * CJX's Annoyance List
 !   - URL: https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
 !   - Version: 202612072109
@@ -5210,7 +5210,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||welcome.hubinternational.com^
 ||winstonsalembusinesssettlement.e.epiqnotification.com^
 ||wmc.westwoodgroup.com^
-||www.marketing.cadencefranchising.com^
 ||www2.ecina.com^
 ||yourhealth.nwh.org^
 ||act-on.infolytica.com^
@@ -30733,9 +30732,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||survey.relationshipone.com^
 ||tracking.adp.pe^
 ||user.relationshipone.com^
-||www.r1lca.com^
-||www.tracking.adp.pl^
-||www.tracking.adp.sg^
 ||accelerate.nuance.com^
 ||ama.tsysmerchantsolutions.com^
 ||aosmith.advancedtech.com^
@@ -30876,9 +30872,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||whatif.se.adobe.com^
 ||whatif.uk.adobe.com^
 ||workforce-optimization.insperity.com^
-||www.myhotelpix.biz^
-||www.myhotelpix.org^
-||www.text2heat.com^
 ||www2.enoughproject.com^
 ||1886.olympia.co.uk^
 ||connect.virginmediao2business.co.uk^
@@ -31689,7 +31682,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||s1387739968.rxdev.net^
 ||talent-stage.intuit.com^
 ||trck.adamembersinsuranceplans.protective.com^
-||www.go.web-cast.ro^
 ||app.gopoly.com^
 ||app.news.ticketsnorth.ca^
 ||app.popejoypresents.com^
@@ -32115,8 +32107,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||tracking.care.luminishealth.org^
 ||tracking.xaapbuildings.com^
 ||trk.himssconference.com^
-||u.qualfonteam.com^
-||www.qualfonteam.com^
 ||campaign.cunzite.com^
 ||campaign.taifalemarat.com^
 ||pages.tahaluf.com^
@@ -33529,7 +33519,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||woof.petsylabs.com^
 ||woof.psi-lekarna.cz^
 ||woof.psia-apteka.com^
-||www.clickaroozquest.com^
 ||yb.trck.richmarketwaves.com^
 ||your.track.oldamericanbroker.com^
 ||zk.atarsuccess.com.au^
@@ -40097,6 +40086,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||load.custom.tropicos.com^
 ||load.customerhelper.adelantique.com^
 ||load.d.alu-profile-zuschnitt.de^
+||load.d.at-sensors.com^
 ||load.d.berlin-personaltrainer.de^
 ||load.d.blaser.de^
 ||load.d.chaoskarts.com^
@@ -40233,6 +40223,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||load.first.vander-nat.nl^
 ||load.first.vattenvalet.se^
 ||load.flawlessfinejewelry.ie^
+||load.florens.leuchtmittelmarkt.com^
 ||load.flow.cloudstrive.ai^
 ||load.flow.harmony-auto.de^
 ||load.flow.kinder-lieben-karate.de^
@@ -41655,6 +41646,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||load.ss.struergrandhotel.com^
 ||load.ss.struergrandhotel.dk^
 ||load.ss.studioreverse.pl^
+||load.ss.tandzorgclinic.nl^
 ||load.ss.tek-service.dk^
 ||load.ss.termest.it^
 ||load.ss.tezyo.ro^
@@ -66088,6 +66080,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||load.at.artportunityknocks.org^
 ||load.at.axiv.live^
 ||load.at.bakkiecentrebellville.co.za^
+||load.at.cakesconcealed.com^
 ||load.at.contenttosales.io^
 ||load.at.dogsports4uacademy.com^
 ||load.at.golfgiftdays.com^
@@ -67763,6 +67756,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||load.olivetree.emilyrollings.com^
 ||load.ompdhqyb.stapework.com^
 ||load.omsgtmus.omstars.com^
+||load.or.ornobd.com^
 ||load.orange.bestglp1.com^
 ||load.orientlegacycruise.com^
 ||load.orleanskia.com^
@@ -69336,6 +69330,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||load.sst.unityfostercare.co.uk^
 ||load.sst.urbanarrow.com^
 ||load.sst.vascularesteticaesaude.com.br^
+||load.sst.velvetdewbd.com^
 ||load.sst.verlag-schlosser.de^
 ||load.sst.vluchtelingenwerk.nl^
 ||load.sst.voordeligdesignsanitair.nl^
@@ -91462,7 +91457,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||ww.bookyourvisitnow.com^
 ||wwpiwhdy.therollinrust.com^
 ||wwscjkxt.notifytechnology.com^
-||www.stcai.net^
 ||www2.acclivet.com^
 ||wwww.kickasst.help^
 ||wxhiggbt.koreanskinfood.com^
@@ -93225,6 +93219,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||stats.eddycode.dev^
 ||stats.edlinkremote.com^
 ||stats.elcrucerista.es^
+||stats.eliasruiz.com^
 ||stats.empor.fi^
 ||stats.epaulis.fr^
 ||stats.eprojekt.design^
@@ -469241,6 +469236,10 @@ mexc.com##+js(set-local-storage-item, _yjsu_yjad, $remove$)
 ||google-analytics.com^$object,redirect=noop.js,script
 ||googletagmanager.com/gtag/$3p,object,redirect=noop.js,script
 @@||nlog.naver.com/n|$domain=search.naver.com|www.naver.com
+||mmopixel.com/fuiy/
+||atlassian.net/gateway/api/telemetry|
+||eyebuydirect.com/conversion/log?
+||soundcore.com/metrics?
 ||ldplayer.net/api/visitor-signal|
 ||subsplease.org/analytics
 ||french-stream.net/hists/
@@ -474828,7 +474827,7 @@ dlsdk.appsflyer.com^
 ||int.vaicore.xyz^
 ||int.vlancaa.fun^
 ||tok.vaicore.xyz^
-||beacon.logging.zozo.com^
+||logging.zozo.com^
 ||model-api.learnings.ai^
 ||appmetrica.sovcombank.ru^
 ||pp3-sdkdata-v2.profilepassport.jp^
