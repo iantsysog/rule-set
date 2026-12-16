@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in uBO (but exist in AdGuard)
-! Last modified: Tue, 15 Dec 2026 09:57:26 GMT
+! Last modified: Wed, 16 Dec 2026 05:50:07 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,7 +8,7 @@
 ! Included filters:
 ! * AdGuard Tracking Protection filter (Optimized)
 !   - URL: https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt
-!   - Version: 2.1.17.95
+!   - Version: 2.1.18.3
 ! * CJX's Annoyance List
 !   - URL: https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
 !   - Version: 202612072109
@@ -92653,6 +92653,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||countly.
 ||countly-
 |piwik.
+||analytics.morphe-patches.software^
 ||sbs-log.cloud.sbs.co.kr^
 ||pwc.pravda.com.ua^
 ||pwct.pravda.com.ua^
@@ -484354,6 +484355,10 @@ mexc.com##+js(set-local-storage-item, _yjsu_yjad, $remove$)
 ||google-analytics.com^$object,redirect=noop.js,script
 ||googletagmanager.com/gtag/$3p,object,redirect=noop.js,script
 @@||nlog.naver.com/n|$domain=search.naver.com|www.naver.com
+||allkeyshop.com/analytics/
+||moanatv.live/api/analytics-ingest|
+||neuralanalog.com/ph/
+||neuralanalog.com/fb-capi/
 ||vimeos.net/js/xvs-live-analytics.js
 ||anker.com/metrics?
 ||chillflix.pw/api/analytics/player|
