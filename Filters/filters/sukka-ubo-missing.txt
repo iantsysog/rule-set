@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in uBO (but exist in AdGuard)
-! Last modified: Wed, 16 Dec 2026 05:50:07 GMT
+! Last modified: Wed, 16 Dec 2026 20:57:56 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,7 +8,7 @@
 ! Included filters:
 ! * AdGuard Tracking Protection filter (Optimized)
 !   - URL: https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt
-!   - Version: 2.1.18.3
+!   - Version: 2.1.18.10
 ! * CJX's Annoyance List
 !   - URL: https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
 !   - Version: 202612072109
@@ -220,6 +220,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||ib.snssdk.com^
 ||xlog.snssdk.com^
 ||log.snssdk.com^
+||agilesrv.com^
 ||service.wemass.com^
 ||adultbox.hu^
 ||ai-dog-coloring-pages.com^
@@ -711,7 +712,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||ana.uhyou.com^
 ||adsmoloco.com^$3p
 ||tg.meitu.com^
-||telemetrydeck.com^
+||telemetrydeck.com^$3p
 ||superboosty.com^
 ||dyn-rev.app^
 ||api.melonity.gg^
@@ -65472,7 +65473,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||hub.windsorfuneralhome.com.au^
 ||hub.yallacouples.com^
 ||hub.zenler.com^
-||hub2.eldorado.gg^
 ||hubapitrack.sorveteria60sabores.com.br^
 ||huehue.fresha.com^
 ||huellas.companeropeludo.com^
@@ -92653,6 +92653,9 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||countly.
 ||countly-
 |piwik.
+||realtime-signalr.roblox.com^
+||analytics.funsites.app^
+||nelo2-col.navercorp.com^
 ||analytics.morphe-patches.software^
 ||sbs-log.cloud.sbs.co.kr^
 ||pwc.pravda.com.ua^
@@ -484355,6 +484358,9 @@ mexc.com##+js(set-local-storage-item, _yjsu_yjad, $remove$)
 ||google-analytics.com^$object,redirect=noop.js,script
 ||googletagmanager.com/gtag/$3p,object,redirect=noop.js,script
 @@||nlog.naver.com/n|$domain=search.naver.com|www.naver.com
+||static.cdn-cian.ru/frontend/frontend-sdk/analytics/ca.v*.js
+||api.cian.ru/browser-telemetry/v*/send-log/
+||api.chzzk.naver.com/service/live-status
 ||allkeyshop.com/analytics/
 ||moanatv.live/api/analytics-ingest|
 ||neuralanalog.com/ph/
@@ -487698,7 +487704,6 @@ ciudad.com.ar###cxense-wrapper
 ||samsungtechwin.com/*.gif?orig=
 ||samsungtechwin.com/*.gif?e=
 ||marche.onward.co.jp/*/sys/top_adobe_analytics.js
-||nelo2-col.navercorp.com^$domain=~map.naver.com
 ||rs.mail.ru^$domain=~account.mail.ru
 ||click.aliexpress.com^$image,script
 ||dw.cbsi.com^$domain=~cbsi.com
@@ -489997,6 +490002,9 @@ dlsdk.appsflyer.com^
 ||int.vaicore.xyz^
 ||int.vlancaa.fun^
 ||tok.vaicore.xyz^
+||log.elementagames.com^
+||dp-collect.elementagames.com^
+||evt.red-conversion.com^
 ||classify-app-in.allawnos.com^
 ||logging.zozo.com^
 ||model-api.learnings.ai^
@@ -491026,6 +491034,7 @@ d4?appid*type*
 @@||googletagmanager.com/gtm.js$domain=saturn.de
 @@||metrics.us.playstation.com/b/ss/
 @@||st-*.dynamicyield.com/st*&inHead=true&id=*&jsession=*scriptVersion=*&noConsent=
+@@||googletagmanager.com/gtm.js$domain=kentei.e-typing.ne.jp
 @@||order.papajohns.bg/js/modules/cookie_tracking/facebook_pixel_manager.js
 nbcsports.com##+js(set-constant, mParticle.Identity.getCurrentUser, noopFunc)
 @@||cdn.shopify.com/oxygen-v*/assets/clarity-*.js$domain=westwing.co.uk|westwing.com.br|westwing.cz|westwing.de|westwing.es|westwing.fr|westwing.it|westwing.nl|westwing.sk
