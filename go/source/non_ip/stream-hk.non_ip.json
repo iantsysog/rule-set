@@ -3,7 +3,6 @@
   "rules": [
     {
       "domain": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
         "hbolb.onwardsmg.com",
         "apm-misaka.biliapi.net",
         "players.brightcove.net",
@@ -41,20 +40,20 @@
     },
     {
       "process_name": [
+        "com.bstar.intl",
+        "com.hktve.viutv",
         "com.viu.pad",
         "com.viu.phone",
-        "com.vuclip.viu",
-        "com.hktve.viutv",
-        "com.bstar.intl"
+        "com.vuclip.viu"
       ]
     },
     {
       "package_name": [
+        "com.bstar.intl",
+        "com.hktve.viutv",
         "com.viu.pad",
         "com.viu.phone",
-        "com.vuclip.viu",
-        "com.hktve.viutv",
-        "com.bstar.intl"
+        "com.vuclip.viu"
       ]
     }
   ]

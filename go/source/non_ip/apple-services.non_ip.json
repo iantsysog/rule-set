@@ -2,7 +2,6 @@
   "version": 5,
   "rules": [
     {
-      "domain": "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
       "domain_suffix": [
         "me.com",
         "apple.co",
@@ -25,26 +24,26 @@
     },
     {
       "process_name": [
-        "com.apple.geod",
-        "mapspushd",
-        "com.apple.Maps",
-        "apsd",
-        "fmfd",
-        "findmydevice-user-agent",
         "CoreLocationAgent",
-        "WeatherWidget"
+        "WeatherWidget",
+        "apsd",
+        "com.apple.Maps",
+        "com.apple.geod",
+        "findmydevice-user-agent",
+        "fmfd",
+        "mapspushd"
       ]
     },
     {
       "package_name": [
-        "com.apple.geod",
-        "mapspushd",
-        "com.apple.Maps",
-        "apsd",
-        "fmfd",
-        "findmydevice-user-agent",
         "CoreLocationAgent",
-        "WeatherWidget"
+        "WeatherWidget",
+        "apsd",
+        "com.apple.Maps",
+        "com.apple.geod",
+        "findmydevice-user-agent",
+        "fmfd",
+        "mapspushd"
       ]
     }
   ]

@@ -15,7 +15,6 @@
     },
     {
       "domain": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
         "ad.12306.cn",
         "push.12306.cn",
         "epay.10010.com",
@@ -64,29 +63,29 @@
         "video-zb.cloudvideocdn.taobao.com"
       ],
       "domain_keyword": [
-        "bahoom",
+        "-fin.meituan.com",
         "-flv.meituan.net",
         "-live.meituan.net",
-        "-fin.meituan.com"
+        "bahoom"
       ],
       "port": 7680
     },
     {
       "process_name": [
-        "Tencent Lemon",
-        "LemonMonitor",
-        "LemonDaemon",
         "LemonAgent",
-        "LemonService"
+        "LemonDaemon",
+        "LemonMonitor",
+        "LemonService",
+        "Tencent Lemon"
       ]
     },
     {
       "package_name": [
-        "Tencent Lemon",
-        "LemonMonitor",
-        "LemonDaemon",
         "LemonAgent",
-        "LemonService"
+        "LemonDaemon",
+        "LemonMonitor",
+        "LemonService",
+        "Tencent Lemon"
       ]
     }
   ]

@@ -2,17 +2,16 @@
   "version": 5,
   "rules": [
     {
-      "domain": "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
       "domain_regex": [
-        "^download[\\w.-]*?\\.mediafire\\.com$",
-        "^ftp\\.[\\w.-][\\w.-]\\.debian\\.org$",
-        "^ftp\\.[\\w.-][\\w.-]\\.freebsd\\.org$",
-        "^s3\\.[\\w.-]*?\\.backblazeb2\\.com$",
         "^[\\w.-]*?\\.s3\\.[\\w.-]*?\\.backblazeb2\\.com$",
         "^cdn-[\\w.-]*?\\.comaps\\.app$",
         "^cdn-[\\w.-]*?\\.comaps\\.tech$",
         "^cdn-[\\w.-]*?\\.organicmaps\\.app$",
-        "^dl-[\\w.-]*?\\.mypikpak\\.com$"
+        "^dl-[\\w.-]*?\\.mypikpak\\.com$",
+        "^download[\\w.-]*?\\.mediafire\\.com$",
+        "^ftp\\.[\\w.-][\\w.-]\\.debian\\.org$",
+        "^ftp\\.[\\w.-][\\w.-]\\.freebsd\\.org$",
+        "^s3\\.[\\w.-]*?\\.backblazeb2\\.com$"
       ]
     },
     {

@@ -3,7 +3,6 @@
   "rules": [
     {
       "domain": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
         "tubi.tv",
         "vudu.com",
         "tubitv.com",
@@ -269,56 +268,56 @@
         "dca-ll-livedazn-dznlivejp.s.llnwi.net"
       ],
       "domain_keyword": [
-        "avoddashs",
-        "bbcfmt",
-        "uk-live",
-        "voddazn",
-        "jooxweb-api",
-        "nowtv100",
-        "rthklive",
-        "netflixdnstest",
-        "dualstack.apiproxy-",
-        "dualstack.ichnaea-web-",
-        "apiproxy-device-prod-nlb-",
         "-spotify-com",
         "-tiktokcdn-com",
-        "tvbanywhere"
+        "apiproxy-device-prod-nlb-",
+        "avoddashs",
+        "bbcfmt",
+        "dualstack.apiproxy-",
+        "dualstack.ichnaea-web-",
+        "jooxweb-api",
+        "netflixdnstest",
+        "nowtv100",
+        "rthklive",
+        "tvbanywhere",
+        "uk-live",
+        "voddazn"
       ]
     },
     {
       "process_name": [
         "com.amazon.avod.thirdpartyclient",
-        "tv",
-        "music",
         "com.bstar.intl",
+        "com.hktve.viutv",
         "com.hulu.plus",
-        "com.tencent.ibg.joox",
         "com.linecorp.linetv",
         "com.netflix.mediaclient",
+        "com.tencent.ibg.joox",
         "com.twgood.android",
-        "tv.twitch.android.app",
         "com.viu.pad",
         "com.viu.phone",
         "com.vuclip.viu",
-        "com.hktve.viutv"
+        "music",
+        "tv",
+        "tv.twitch.android.app"
       ]
     },
     {
       "package_name": [
         "com.amazon.avod.thirdpartyclient",
-        "tv",
-        "music",
         "com.bstar.intl",
+        "com.hktve.viutv",
         "com.hulu.plus",
-        "com.tencent.ibg.joox",
         "com.linecorp.linetv",
         "com.netflix.mediaclient",
+        "com.tencent.ibg.joox",
         "com.twgood.android",
-        "tv.twitch.android.app",
         "com.viu.pad",
         "com.viu.phone",
         "com.vuclip.viu",
-        "com.hktve.viutv"
+        "music",
+        "tv",
+        "tv.twitch.android.app"
       ]
     }
   ]

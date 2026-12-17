@@ -15,7 +15,6 @@
     },
     {
       "domain": [
-        "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
         "stun.douyucdn.cn",
         "stun1.douyucdn.cn",
         "livewebbs2pcdn.msstatic.com",
@@ -61,14 +60,14 @@
         "p2pupgrade.gamedl.qq.com"
       ],
       "domain_keyword": [
-        "-p2p.pull.yximgs.com",
-        "-p2p-v2.pull.yximgs.com"
+        "-p2p-v2.pull.yximgs.com",
+        "-p2p.pull.yximgs.com"
       ],
       "domain_regex": [
+        "^dyp2p-[\\w.-]*?\\.douyucdn\\.cn$",
         "^p2p[\\w.-]*?\\.qq\\.com$",
         "^p2p-[\\w.-]*?\\.douyucdn\\.cn$",
         "^p2pchunk-[\\w.-]*?\\.douyucdn\\.cn$",
-        "^dyp2p-[\\w.-]*?\\.douyucdn\\.cn$",
         "^p2plive-[\\w.-]*?\\.douyucdn\\.cn$",
         "^stun[\\w.-]*?\\.douyucdn\\.cn$",
         "^upos-sz-302[\\w.-]*?\\.bilivideo\\.com$"
