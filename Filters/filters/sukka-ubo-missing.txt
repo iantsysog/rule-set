@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in uBO (but exist in AdGuard)
-! Last modified: Thu, 17 Dec 2026 17:51:48 GMT
+! Last modified: Fri, 18 Dec 2026 17:37:04 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,7 +8,7 @@
 ! Included filters:
 ! * AdGuard Tracking Protection filter (Optimized)
 !   - URL: https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt
-!   - Version: 2.1.18.17
+!   - Version: 2.1.18.21
 ! * CJX's Annoyance List
 !   - URL: https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
 !   - Version: 202612072109
@@ -92656,6 +92656,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||tivan.video.yahoo.com^
 ||realtime-signalr.roblox.com^
 ||analytics.funsites.app^
+||dp-collect.elementagames.com^
 ||nelo2-col.navercorp.com^
 ||analytics.morphe-patches.software^
 ||sbs-log.cloud.sbs.co.kr^
@@ -484360,6 +484361,7 @@ mexc.com##+js(set-local-storage-item, _yjsu_yjad, $remove$)
 ||google-analytics.com^$object,redirect=noop.js,script
 ||googletagmanager.com/gtag/$3p,object,redirect=noop.js,script
 @@||nlog.naver.com/n|$domain=search.naver.com|www.naver.com
+/^https:\/\/www\.upday\.com\/[a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9]\.js$/$script,match-case,domain=upday.com
 ||api.seel.com/gateway/frontend/api/push-event|
 getmatch.ru##+js(set-local-storage-item, ca_landing_anon_id, $remove$)
 ||getmatch.ru/api/analytics/
@@ -484367,6 +484369,8 @@ getmatch.ru##+js(set-local-storage-item, ca_landing_anon_id, $remove$)
 ||api.cian.ru/browser-telemetry/v*/send-log/
 ||api.chzzk.naver.com/service/live-status
 ||allkeyshop.com/analytics/
+||tiger-algebra.com/papi/vitals
+||elementagames.com/server/index.php/home/point$xhr
 ||moanatv.live/api/analytics-ingest|
 ||neuralanalog.com/ph/
 ||neuralanalog.com/fb-capi/
@@ -489967,7 +489971,7 @@ dlsdk.appsflyersdk.com^
 ||*launches.appsflyersdk.com^
 ||*conversions.appsflyersdk.com^
 ||*register.appsflyersdk.com^
-||lklfwu-inapps.appsflyersdk.com^
+-inapps.appsflyersdk.com^
 ||adrevenue.appsflyer.com^
 ||api.appsflyer.com^
 ||api2.appsflyer.com^
@@ -490007,8 +490011,8 @@ dlsdk.appsflyer.com^
 ||int.vaicore.xyz^
 ||int.vlancaa.fun^
 ||tok.vaicore.xyz^
+||hermes-api.learnings.ai^
 ||log.elementagames.com^
-||dp-collect.elementagames.com^
 ||evt.red-conversion.com^
 ||classify-app-in.allawnos.com^
 ||logging.zozo.com^
