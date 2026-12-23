@@ -1,14 +1,14 @@
 #########################################
 # Sukka's Ruleset - Speedtest Domains
-# Last Updated: 2026-12-20T17:07:37.043Z
-# Size: 2585
+# Last Updated: 2026-12-23T18:54:37.676Z
+# Size: 2587
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
 #
 # This file contains common speedtest endpoints.
 #
-# $content-hash-v1$:vH_DcDTPiDG-lgnz079mcvfsdC9UgO675u0O8xyl0xk$
+# $content-hash-v1$:xwqsDeAJ5WPYr5pjQFbguNVzuz-wyVv2_eABvqO7UqE$
 #########################################
 +.fast.com
 fastme.ir
@@ -415,6 +415,7 @@ speedtest.telfs.com
 speedtest.trined.nl
 speedtest.tulix.com
 +.speedtest.vianet.ca
+speedtest.vulut.com
 speedtest.wccta.com
 +.speedtest.wobcom.de
 speedtest.wolnet.it
@@ -954,6 +955,7 @@ speedtestmi2.tilab.com
 speedtestrm2.tilab.com
 speedtestto2.tilab.com
 +.speedtestunonet.com.br
+spt.ipnetbroadband.com
 srv1297868.hstgr.cloud
 srv1297894.hstgr.cloud
 srv1297896.hstgr.cloud
