@@ -2,7 +2,10 @@
   "version": 5,
   "rules": [
     {
-      "domain": "url.cn",
+      "domain": [
+        "url.cn",
+        "mpvideo.qpic.cn"
+      ],
       "domain_suffix": [
         "qq.com",
         "cnb.cool",
@@ -42,6 +45,7 @@
         "tencentcs.cn",
         "qcloudimg.com",
         "wegame.com.cn",
+        "wxlivecdn.com",
         "tencent.com.cn",
         "wegameplus.com",
         "tencent-cloud.cn",
@@ -49,7 +53,8 @@
         "weixinbridge.com",
         "tencent-cloud.com",
         "tencent-cloud.net",
-        "anticheatexpert.com"
+        "anticheatexpert.com",
+        "werepository.com.cn"
       ]
     }
   ]
