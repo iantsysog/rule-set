@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in uBO (but exist in AdGuard)
-! Last modified: Wed, 23 Dec 2026 18:54:49 GMT
+! Last modified: Thu, 24 Dec 2026 18:36:39 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,7 +8,7 @@
 ! Included filters:
 ! * AdGuard Tracking Protection filter (Optimized)
 !   - URL: https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt
-!   - Version: 2.1.18.64
+!   - Version: 2.1.18.77
 ! * CJX's Annoyance List
 !   - URL: https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
 !   - Version: 202612072109
@@ -92656,6 +92656,8 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||countly.
 ||countly-
 |piwik.
+||pa.cdn.uis.awsstatic.com^
+||monitoring.senpai.house^
 ||px.washingtonpost.com^
 ||rt.hwupgrade.it^
 ||matomo.5element.by^
@@ -99405,8 +99407,11 @@ prd.api.bleacherreport.com^
 ||stat.pravdafrance.com^
 ||gtm.temu.com^
 .prod.pr.analytics.console.aws.a2z.com
-||log.shortbread.analytics.console.aws.a2z.com^
+||log.shortbread.console.api.aws^
 ||log.shortbread.aws.dev^
+||shortbread.analytics.console.aws.a2z.com^
+||tools.shortbread.panorama.console.api.aws^
+||d2c.aws.amazon.com^
 ||minerva.devices.a2z.com^
 ||s.pie.org^
 ||telemetry.insights.video.a2z.com^
@@ -483944,7 +483949,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||pxl-us.
 /impr-trck?
 /prgr-trk?
-||umami.$domain=~umami.is|~umami.recipes
+||umami.$domain=~umami.is|~umami.recipes|~umami.software
 .co/gr?id=
 /api/site/tracking-config/*
 /api/track|$3p,xhr
@@ -484375,8 +484380,21 @@ mexc.com##+js(set-local-storage-item, _yjsu_yjad, $remove$)
 $domain=gettr.com|raycast.com,permissions=loopback-network=()
 $domain=gettr.com|raycast.com,permissions=local-network=()
 @@||nlog.naver.com/n|$domain=search.naver.com|www.naver.com
+||api.atomicmail.io/v*/users/analytics/
+||api.atomicmail.io/v*/nudges/visit
+||console.aws.amazon.com/panoramaroute|
+||panorama.console.api.aws/panoramaroute|
+||console.api.aws/telemetry/
+||console.aws.a2z.com/telemetry/
+||classicrank.com/api/hi?
+||classicrank.com/assets/cr-analytics.js^
+||assets.voyado.com/jsfiles/analytics_*.min.js
+||blog.hatena.ne.jp/api/log?
 ||ibaotv.com/xhs/c.js^
 ||cdn.diginetica.net/fingerprint/
+||api.alphasquare.co.kr/alphaquest/v1/alphaquests/visits|
+||api.alphasquare.co.kr/insight/v1/posts/increase-view-count|
+||api.alphasquare.co.kr/unleash/proxy/client/metrics|
 ||incogni.com/fpomup/
 ||wikily.gg/*/api/event
 ||hisarhospital.com/fdyr/
@@ -491070,6 +491088,7 @@ d4?appid*type*
 @@||googletagmanager.com/gtm.js$domain=saturn.de
 @@||metrics.us.playstation.com/b/ss/
 @@||st-*.dynamicyield.com/st*&inHead=true&id=*&jsession=*scriptVersion=*&noConsent=
+@@||st-*.dynamicyield.com/st/$domain=platekompaniet.no
 @@||unagi.amazon.*/events/com.amazon.csm.csa.prod$~3p
 @@||googletagmanager.com/gtm.js$domain=kentei.e-typing.ne.jp
 @@||order.papajohns.bg/js/modules/cookie_tracking/facebook_pixel_manager.js
