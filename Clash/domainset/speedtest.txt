@@ -1,14 +1,14 @@
 #########################################
 # Sukka's Ruleset - Speedtest Domains
-# Last Updated: 2026-12-25T18:37:02.821Z
-# Size: 2630
+# Last Updated: 2026-12-27T17:57:11.465Z
+# Size: 2633
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
 #
 # This file contains common speedtest endpoints.
 #
-# $content-hash-v1$:qm7dJmTKeDAAm7ZFd8451t5Ew6xgBjngJE3XtxgzTt8$
+# $content-hash-v1$:h798d-oTYQXmraUry1-2L8PoLV6h6KTQtwJZPkldLbc$
 #########################################
 +.fast.com
 fastme.ir
@@ -417,6 +417,7 @@ speedtest.sptel.com
 speedtest.telbo.net
 speedtest.telfs.com
 +.speedtest.telus.com
+speedtest.theisp.in
 speedtest.trined.nl
 speedtest.tulix.com
 +.speedtest.vianet.ca
@@ -1159,6 +1160,7 @@ speedtest2.digimobil.es
 speedtest2.il.mycci.net
 speedtest2.openfiber.it
 speedtest2.pa.mycci.net
+speedtest2.poohslab.xyz
 speedtest3nl.quickqc.nl
 speedtest4.digimobil.es
 speedtest5.fybercom.net
@@ -2324,6 +2326,7 @@ speedtest.g5nortetelecom.com.br
 speedtest.japanettelecom.com.br
 speedtest.joshicommunication.in
 speedtest.kc2.everfastfiber.com
+speedtest.makscommunications.in
 speedtest.pinguimtelecom.net.br
 speedtest.saidnettelecom.com.br
 speedtest.speednetmacapa.com.br
