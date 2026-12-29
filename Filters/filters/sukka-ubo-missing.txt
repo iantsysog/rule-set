@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in uBO (but exist in AdGuard)
-! Last modified: Mon, 28 Dec 2026 22:16:24 GMT
+! Last modified: Tue, 29 Dec 2026 19:50:33 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,7 +8,7 @@
 ! Included filters:
 ! * AdGuard Tracking Protection filter (Optimized)
 !   - URL: https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt
-!   - Version: 2.1.19.18
+!   - Version: 2.1.19.28
 ! * CJX's Annoyance List
 !   - URL: https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
 !   - Version: 202612072109
@@ -220,6 +220,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||ib.snssdk.com^
 ||xlog.snssdk.com^
 ||log.snssdk.com^
+||analytics2.truyen-hentai.com^
 ||px.brandsystem.group^
 ||npmcache.com^
 ||tracker-ec-force.com^
@@ -33511,12 +33512,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||trk.agency^
 ||treker.fun^
 ||1.ccm-trk.com^
-||1.tracktrack.org^
-||2.tracktrack.org^
-||4.tracktrack.org^
-||5.tracktrack.org^
-||6.tracktrack.org^
-||7.tracktrack.org^
 ||a1.americasavingsexperts.com^
 ||a2.americasavingsexperts.com^
 ||a3.americasavingsexperts.com^
@@ -34639,7 +34634,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||woof.petsylabs.com^
 ||woof.psi-lekarna.cz^
 ||woof.psia-apteka.com^
-||www.tracktrack.org^
 ||your.track.oldamericanbroker.com^
 ||zk.atarsuccess.com.au^
 ||a.dailybalanceguide.store^
@@ -69291,6 +69285,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||load.gtm.zgummy.com.br^
 ||load.gtm.zikagent.ai^
 ||load.gtm.zisla.com^
+||load.gtm.zutrix.com^
 ||load.gtm1.ecu.edu.au^
 ||load.gtm2.beecorp.com.br^
 ||load.gtm2.ecu.edu.au^
@@ -94369,6 +94364,13 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||countly.
 ||countly-
 |piwik.
+||trk2.peatix.com^
+||gif.mb.softbank.jp^
+||kuronekoyamato.webcas.net^
+||ml7.baitoru.com^
+||auth.rainbet.com^
+||auth.rbg.gg^
+||metrics.rbg.gg^
 ||realcontent.fprime.at^
 ||evt.uchi.ru^
 ||pa.cdn.uis.awsstatic.com^
@@ -124570,6 +124572,10 @@ mexc.com##+js(set-local-storage-item, _yjsu_yjad, $remove$)
 $domain=gettr.com|raycast.com,permissions=loopback-network=()
 $domain=gettr.com|raycast.com,permissions=local-network=()
 @@||nlog.naver.com/n|$domain=search.naver.com|www.naver.com
+||capi.connatix.com/metrics/$important
+||ins.connatix.com/*/insights$important
+||lightning-recommend.io/api/*/tracking/
+hands.net###recommendarea-cate
 ||pixhost.cc/*/|$script
 ||fincutmen.com/monitoring|
 ||trueprivacy.io/cdn-cgi/trace
@@ -130253,6 +130259,8 @@ dlsdk.appsflyer.com^
 ||int.vaicore.xyz^
 ||int.vlancaa.fun^
 ||tok.vaicore.xyz^
+||event.ssp.taxssp.com^
+||tra-*.free-reels.com^
 ||hermes-api.learnings.ai^
 ||log.elementagames.com^
 ||evt.red-conversion.com^
@@ -131284,6 +131292,7 @@ d4?appid*type*
 @@||googletagmanager.com/gtm.js$domain=saturn.de
 @@||metrics.us.playstation.com/b/ss/
 @@||st-*.dynamicyield.com/st*&inHead=true&id=*&jsession=*scriptVersion=*&noConsent=
+@@||googletagmanager.com/gtm.js$domain=colorful.futabanet.jp
 @@||googletagmanager.com/gtm.js$domain=heraldo.es
 @@||cdn.shopify.com/oxygen-v*/assets/clarity-*.js$domain=fincutmen.com
 geiriadur.ac.uk##+js(set-constant, get_fingerprint, noopFunc)
