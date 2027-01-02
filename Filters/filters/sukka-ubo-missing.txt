@@ -1,5 +1,5 @@
 ! Title: [sukka] Filters missing in uBO (but exist in AdGuard)
-! Last modified: Fri, 01 Jan 2027 19:42:27 GMT
+! Last modified: Sat, 02 Jan 2027 18:08:54 GMT
 ! Expires: 8 hours
 ! Description: Some third party filter lists collected and combined by Sukka
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
@@ -8,7 +8,7 @@
 ! Included filters:
 ! * AdGuard Tracking Protection filter (Optimized)
 !   - URL: https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt
-!   - Version: 2.1.19.62
+!   - Version: 2.1.19.71
 ! * CJX's Annoyance List
 !   - URL: https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
 !   - Version: 202612072109
@@ -50196,7 +50196,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||sst.glow-bar.de^
 ||sst.glowevents.co.uk^
 ||sst.gobanna.com^
-||sst.gocar.be^
 ||sst.goedhoesje.nl^
 ||sst.goedkopedisposable.be^
 ||sst.goedkopedisposable.de^
@@ -124581,7 +124580,6 @@ mexc.com##+js(set-local-storage-item, _yjsu_yjad, $remove$)
 $domain=gettr.com|raycast.com,permissions=loopback-network=()
 $domain=gettr.com|raycast.com,permissions=local-network=()
 @@||nlog.naver.com/n|$domain=search.naver.com|www.naver.com
-||api.agrd-tm.com/api/v*/event|
 ||matele.be/custom/jwevent/
 ||website-editor.net/performance/
 ||website-editor.net/feature/metrics
